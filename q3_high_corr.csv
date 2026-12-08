@@ -1,0 +1,5 @@
+feature_1,feature_2,r
+GarageCars,GarageArea,0.8810964465007218
+TotalBsmtSF,1stFlrSF,0.8321624675195317
+YearBuilt,GarageYrBlt,0.8173612362950072
+GrLivArea,TotRmsAbvGrd,0.8171001133361077

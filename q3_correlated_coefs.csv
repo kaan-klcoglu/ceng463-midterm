@@ -1,0 +1,5 @@
+,OLS,Ridge,Lasso
+GarageCars,0.0632,0.0329,0.0587
+GarageArea,0.0093,0.0277,0.0
+GrLivArea,47920833894.9872,0.0285,0.0568
+TotRmsAbvGrd,0.0278,0.0226,0.0

@@ -1,0 +1,11 @@
+\begin{tabular}{lrrrrrrr}
+\toprule
+model & alpha & cv\_RMSLE & cv\_RMSE\_\$\_mean & cv\_RMSE\_\$\_worst\_fold & val\_RMSE & val\_R2 & nonzero \\
+\midrule
+OLS & -- & 0.1683 & 71105 & 249436 & 28036 & 0.8687 & 36 \\
+Ridge (\$-selected) & 1778 & 0.1979 & 50740 & 94321 & 38479 & 0.7528 & 36 \\
+Ridge (log-selected) & 177.8279 & 0.1646 & 61971 & 201046 & 28745 & 0.8620 & 36 \\
+Lasso (\$-selected) & 0.0866 & 0.2156 & 48773 & 70367 & 44528 & 0.6689 & 7 \\
+Lasso (log-selected) & 0.0065 & 0.1650 & 64459 & 215378 & 28118 & 0.8680 & 22 \\
+\bottomrule
+\end{tabular}

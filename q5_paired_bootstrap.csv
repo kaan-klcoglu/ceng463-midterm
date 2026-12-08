@@ -1,0 +1,4 @@
+A,B,observed_diff,ci95_low,ci95_high,share_resamples_A>B
+GradientBoosting,LogisticRegression,0.0257,0.0104,0.0422,0.999
+GradientBoosting,AdaBoost,0.0038,-0.0107,0.018,0.707
+GradientBoosting,RandomForest,0.0146,-0.001,0.0296,0.97

@@ -1,0 +1,10 @@
+\begin{tabular}{llrrr}
+\toprule
+model & best\_params & cv\_macroF1 & cv\_std & search\_s \\
+\midrule
+Dummy (majority) & strategy: most\_frequent & 0.4320 & 0.0001 & 2.8000 \\
+LogisticRegression & C: 1, class\_weight: None & 0.7728 & 0.0070 & 5.3000 \\
+BernoulliNB (binned) & alpha: 0.1, n\_bins: 3 & 0.7251 & 0.0108 & 3.3000 \\
+kNN & n\_neighbors: 31, weights: uniform & 0.7610 & 0.0081 & 4.0000 \\
+\bottomrule
+\end{tabular}

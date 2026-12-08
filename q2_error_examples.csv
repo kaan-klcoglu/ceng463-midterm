@@ -1,0 +1,16 @@
+,age,workclass,education-num,marital-status,occupation,relationship,race,sex,capital-gain,capital-loss,hours-per-week,native-country,true,pred,p_>50K,type,confidence
+48669,30,Self-emp-not-inc,10,Married-spouse-absent,Craft-repair,Own-child,White,Male,0,0,60,United-States,1,0,0.006,FN,0.494
+36345,27,State-gov,9,Never-married,Transport-moving,Not-in-family,Amer-Indian-Eskimo,Male,0,0,38,United-States,1,0,0.011,FN,0.489
+45888,34,Private,10,Never-married,Prof-specialty,Not-in-family,White,Female,0,0,12,United-States,1,0,0.014,FN,0.486
+16459,40,Private,4,Married-civ-spouse,Machine-op-inspct,Husband,White,Male,0,0,40,Mexico,1,0,0.021,FN,0.479
+48149,26,Private,10,Never-married,Machine-op-inspct,Not-in-family,Asian-Pac-Islander,Male,0,0,45,United-States,1,0,0.028,FN,0.472
+28289,56,Private,6,Married-civ-spouse,Other-service,Husband,White,Male,0,0,35,Cuba,1,0,0.03,FN,0.47
+6245,32,Private,9,Divorced,Adm-clerical,Not-in-family,White,Female,0,0,38,United-States,1,0,0.032,FN,0.468
+31297,46,Self-emp-not-inc,13,Divorced,Other-service,Unmarried,Asian-Pac-Islander,Female,0,0,60,South,1,0,0.033,FN,0.467
+33127,53,Private,12,Married-civ-spouse,Exec-managerial,Husband,White,Male,2407,0,99,United-States,0,1,0.965,FP,0.465
+518,41,Private,16,Married-civ-spouse,Prof-specialty,Husband,White,Male,0,2051,60,United-States,0,1,0.963,FP,0.463
+13973,57,Self-emp-not-inc,14,Married-civ-spouse,Sales,Husband,White,Male,0,2129,70,United-States,0,1,0.962,FP,0.462
+20234,62,Self-emp-not-inc,9,Married-civ-spouse,Craft-repair,Husband,White,Male,10566,0,40,United-States,0,1,0.929,FP,0.429
+36621,32,Private,13,Married-civ-spouse,Exec-managerial,Husband,White,Male,4064,0,50,United-States,0,1,0.889,FP,0.389
+7278,66,Self-emp-not-inc,11,Married-civ-spouse,Farming-fishing,Husband,White,Male,4931,0,98,United-States,0,1,0.856,FP,0.356
+27166,35,Private,13,Married-civ-spouse,Prof-specialty,Husband,White,Male,5013,0,40,United-States,0,1,0.845,FP,0.345

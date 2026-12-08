@@ -1,0 +1,12 @@
+\begin{tabular}{lrrrrrrrrrr}
+\toprule
+Model & Selected & Accuracy & Macro-F1 & ROC-AUC & PR-AUC & AP & Recall <=50K & Recall >50K & Prec. >50K & Val Macro-F1 \\
+\midrule
+LogisticRegression & True & 0.8370 & 0.7602 & 0.8872 & 0.7306 & 0.7310 & 0.9224 & 0.5658 & 0.6967 & 0.7702 \\
+BernoulliNB & False & 0.7570 & 0.7118 & 0.8404 & 0.5987 & 0.5976 & 0.7581 & 0.7537 & 0.4952 & 0.7080 \\
+DecisionTree & False & 0.8455 & 0.7773 & 0.8833 & 0.7410 & 0.7190 & 0.9198 & 0.6096 & 0.7053 & 0.7866 \\
+RandomForest & False & 0.8490 & 0.7756 & 0.9018 & 0.7688 & 0.7690 & 0.9343 & 0.5783 & 0.7347 & 0.7813 \\
+AdaBoost & False & 0.8505 & 0.7784 & 0.8976 & 0.7816 & 0.7817 & 0.9343 & 0.5846 & 0.7368 & 0.7921 \\
+GradientBoosting & False & 0.8570 & 0.7892 & 0.9051 & 0.7810 & 0.7812 & 0.9362 & 0.6054 & 0.7494 & 0.7959 \\
+\bottomrule
+\end{tabular}

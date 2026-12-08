@@ -1,0 +1,5 @@
+,proportion
+LogisticRegression,0.794
+BernoulliNB,0.168
+DecisionTree,0.029
+GradientBoosting,0.01

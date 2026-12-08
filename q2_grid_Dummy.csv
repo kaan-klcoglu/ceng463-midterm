@@ -1,0 +1,2 @@
+mean_fit_time,std_fit_time,mean_score_time,std_score_time,param_clf__strategy,params,split0_test_score,split1_test_score,split2_test_score,split3_test_score,split4_test_score,mean_test_score,std_test_score,rank_test_score
+0.019568157196044923,0.0013390269815683048,0.008721446990966797,0.0019230510799611326,most_frequent,{'clf__strategy': 'most_frequent'},0.4318181818181818,0.4320870799810696,0.4320870799810696,0.4320870799810696,0.4320870799810696,0.4320333003484921,0.0001075592651551105,1

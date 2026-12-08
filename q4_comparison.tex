@@ -1,0 +1,11 @@
+\begin{tabular}{lrrrrrr}
+\toprule
+model & cv\_macroF1 & val\_macroF1 & val\_accuracy & train\_macroF1 & fit\_s & predict\_ms\_2000rows \\
+\midrule
+LogisticRegression (ref) & 0.7728 & 0.7702 & 0.8455 & 0.7794 & 0.0700 & 6.2000 \\
+DecisionTree & 0.7840 & 0.7866 & 0.8540 & 0.8109 & 0.0500 & 6.3000 \\
+RandomForest & 0.7881 & 0.7813 & 0.8555 & 0.8688 & 1.6700 & 42.4000 \\
+AdaBoost & 0.7949 & 0.7921 & 0.8595 & 0.8137 & 2.3200 & 136.2000 \\
+GradientBoosting & 0.8007 & 0.7959 & 0.8635 & 0.8457 & 3.1800 & 11.7000 \\
+\bottomrule
+\end{tabular}

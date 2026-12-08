@@ -1,0 +1,5 @@
+n,method,mean_dev_pp,max_dev_pp
+10000,random,0.689,2.86
+10000,stratified,0.01,0.01
+500,random,2.99,13.0
+500,stratified,0.0,0.0

@@ -1,0 +1,5 @@
+model,best_params,cv_macroF1,cv_std,search_s
+Dummy (majority),{'clf__strategy': 'most_frequent'},0.432,0.0001,2.8
+LogisticRegression,"{'clf__C': 1, 'clf__class_weight': None}",0.7728,0.007,5.3
+BernoulliNB (binned),"{'clf__alpha': 0.1, 'pre__num__bin__n_bins': 3}",0.7251,0.0108,3.3
+kNN,"{'clf__n_neighbors': 31, 'clf__weights': 'uniform'}",0.761,0.0081,4.0

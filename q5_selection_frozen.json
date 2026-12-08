@@ -1,0 +1,68 @@
+{
+  "scenario": "statistical prediction",
+  "weights": {
+    "performance": 0.4,
+    "robustness": 0.3,
+    "interpretability": 0.12,
+    "cost": 0.08,
+    "simplicity": 0.1
+  },
+  "subjective_scores": {
+    "interpretability": {
+      "LogisticRegression": 4,
+      "BernoulliNB": 3,
+      "DecisionTree": 3,
+      "RandomForest": 2,
+      "AdaBoost": 2,
+      "GradientBoosting": 2
+    },
+    "simplicity": {
+      "LogisticRegression": 5,
+      "BernoulliNB": 4,
+      "DecisionTree": 4,
+      "RandomForest": 3,
+      "AdaBoost": 3,
+      "GradientBoosting": 2
+    }
+  },
+  "selected": "LogisticRegression",
+  "scores": {
+    "AdaBoost": 0.40451907243409335,
+    "BernoulliNB": 0.5033161724428078,
+    "DecisionTree": 0.5752515700208102,
+    "GradientBoosting": 0.44937022286051487,
+    "LogisticRegression": 0.6804756309687884,
+    "RandomForest": 0.4483266512143745
+  },
+  "timing": {
+    "LogisticRegression": [
+      0.08057109999936074,
+      6.425640010274947
+    ],
+    "BernoulliNB": [
+      0.027656399994157255,
+      8.34494000300765
+    ],
+    "DecisionTree": [
+      0.049907000036910176,
+      6.643799995072186
+    ],
+    "RandomForest": [
+      1.6728389000054449,
+      40.66547998227179
+    ],
+    "AdaBoost": [
+      2.3976017999229953,
+      145.55323999375105
+    ],
+    "GradientBoosting": [
+      3.0400301000336185,
+      11.962620005942881
+    ]
+  },
+  "seed": 42,
+  "model_sha256": {
+    "models_q2.pkl": "4c4e5cd9bb91927290b6779f6f33847438947a098691d7627a494c7f70d69eb4",
+    "models_q4.pkl": "01b78c8146297e6240146f01a625d355ba30f5ae0c3e1183f541303a59e9c64e"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "selected": "RandomForest",
+  "selection_metric": "training CV RMSE",
+  "ridge_alpha_log_selected": 177.82794100389228,
+  "lasso_alpha_log_selected": 0.0064938163157621,
+  "decision_tree_depth": 6,
+  "random_forest_n_estimators": 300,
+  "random_forest_max_features": 0.5,
+  "seed": 42
+}

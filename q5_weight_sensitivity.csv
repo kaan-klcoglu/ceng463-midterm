@@ -1,0 +1,11 @@
+changed,factor,winner
+performance,0.5,LogisticRegression
+performance,2.0,LogisticRegression
+robustness,0.5,LogisticRegression
+robustness,2.0,LogisticRegression
+interpretability,0.5,LogisticRegression
+interpretability,2.0,LogisticRegression
+cost,0.5,LogisticRegression
+cost,2.0,LogisticRegression
+simplicity,0.5,LogisticRegression
+simplicity,2.0,LogisticRegression

@@ -1,0 +1,15 @@
+,dtype,missing,missing_%,unique
+age,int64,0,0.0,74
+workclass,category,2799,5.73,8
+fnlwgt,int64,0,0.0,28523
+education,category,0,0.0,16
+education-num,int64,0,0.0,16
+marital-status,category,0,0.0,7
+occupation,category,2809,5.75,14
+relationship,category,0,0.0,6
+race,category,0,0.0,5
+sex,category,0,0.0,2
+capital-gain,int64,0,0.0,123
+capital-loss,int64,0,0.0,99
+hours-per-week,int64,0,0.0,96
+native-country,category,857,1.75,41

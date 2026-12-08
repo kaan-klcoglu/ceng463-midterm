@@ -1,0 +1,9 @@
+model,class,precision,recall,f1,support
+Dummy (majority),<=50K,0.7605,1.0000,0.8640,1521
+Dummy (majority),>50K,0.0000,0.0000,0.0000,479
+LogisticRegression,<=50K,0.8732,0.9323,0.9017,1521
+LogisticRegression,>50K,0.7261,0.5699,0.6386,479
+BernoulliNB (binned),<=50K,0.9042,0.7567,0.8239,1521
+BernoulliNB (binned),>50K,0.4911,0.7453,0.5920,479
+kNN,<=50K,0.8629,0.9224,0.8916,1521
+kNN,>50K,0.6845,0.5344,0.6002,479
